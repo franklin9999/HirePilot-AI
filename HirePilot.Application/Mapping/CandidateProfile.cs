@@ -15,7 +15,7 @@ namespace HirePilot.Application.Mapping
 
             CreateMap<CreateCandidateDto, Candidate>();
             CreateMap<UpdateCandidateDto, Candidate>();
-            CreateMap<Candidate, CandidateDto>();
+            CreateMap<Candidate, CandidateDto>().ReverseMap();
         }
     }
 }

@@ -34,6 +34,7 @@ namespace HirePilot.API.Controllers
         [HttpPost]
         public async Task<IActionResult> Create(CreateCandidateDto dto)
         {
+            //throw new Exception("Test exception from Controller"); //for testing
             await _candidateService.CreateAsync(dto);
             return Ok("Candidate created successfully.");
         }

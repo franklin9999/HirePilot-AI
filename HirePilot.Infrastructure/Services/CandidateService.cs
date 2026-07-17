@@ -40,6 +40,7 @@ namespace HirePilot.Infrastructure.Services
         {
             var candidate = _mapper.Map<Candidate>(dto);
             candidate.CreatedOn = DateTime.UtcNow;
+            candidate.UpdatedOn = DateTime.UtcNow;
             await _candidateRepository.AddAsync(candidate);
         }
         public async Task UpdateAsync(int id, UpdateCandidateDto dto)

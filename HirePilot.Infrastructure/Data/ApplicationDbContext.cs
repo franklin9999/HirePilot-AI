@@ -13,7 +13,8 @@ namespace HirePilot.Infrastructure.Data
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options) : base(options)
         {
         }
-
         public DbSet<Candidate> Candidates { get; set; } //DbSet<Candidate> creates a table for Candidate entity
+        public DbSet<Recruiter> Recruiters { get; set; }
+
     }
 }
